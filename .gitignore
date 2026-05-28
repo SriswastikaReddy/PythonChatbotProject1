@@ -1,0 +1,11 @@
+# Protect our private credentials
+.env
+
+# Protect the virtual environment libraries
+.venv/
+venv/
+
+# Clear out IDE internal project files and caches
+.idea/
+__pycache__/
+*.pyc
